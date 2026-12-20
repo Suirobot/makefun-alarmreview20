@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "Five stars: my alarm clock screams at 6:30 like it caught me stealing, then lets me negotiate nine minutes of parole."
+ENTRY = "Five stars: at 6:30 my alarm clock shrieks like it caught me stealing, then sells me nine minutes of parole for one slap."
 
 Path("/output").mkdir(parents=True, exist_ok=True)
 Path("/output/entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
